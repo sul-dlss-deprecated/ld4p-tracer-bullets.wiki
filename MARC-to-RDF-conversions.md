@@ -1,4 +1,4 @@
-# Converting MARC binary files to RDF using this and other projects
+# MARC to RDF Conversions
 
 ### Shell Scripts
   - available in https://github.com/sul-dlss/ld4p-tracer-bullet-scripts
@@ -18,14 +18,19 @@
   - `mvn clean && mvn package` will install the artifacts in the repository
   - the maven repository must be added to the JAVA classpath
 
-- where to put MARC binary data files
-  - how to configure the path for those files
-- how to convert MARC to MARC-XML data files
-  - to configure the path for those files
-  - what script to run for that conversion
-  - what artifacts/classes does it require from this project
-- how to convert MARC-XML to RDF data files
-  - to configure the path for those files
-  - what script to run for that conversion
-  - what artifacts/classes does it require from this project
-  - what artifacts/classes does it require from external projects
+### MARC binary data files
+
+  - How to configure the path for those files?
+
+### Convert MARC to MARC-XML data files
+
+  - How to configure the paths for both input/output files?
+  - What script to run for that conversion
+  - What artifacts/classes does it require from this project
+
+### Convert MARC-XML to RDF data files
+
+  - How to configure the paths for both input/output files?
+  - What script to run for the conversion?
+  - What artifacts/classes does it require from this project?
+  - What artifacts/classes does it require from external projects?
